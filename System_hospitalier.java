@@ -34,12 +34,12 @@ public class System_hospitalier {
     }
 
     private String analyserRequete(Requête requête) {
-        
+//c'est une méthode pour analyser les requetes des patients donc on aura acces aux informations sur le patient et ses symptomes.        
         return "requête analysée";
     }
 
     private String comparerDonnes() {
-        
+//Compare les donnees des patients et les symptomes aussi.        
         return "Cluster trouvé";
     }
 
